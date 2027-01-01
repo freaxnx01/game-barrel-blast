@@ -5,7 +5,7 @@ objects that fall over — from a barrel pyramid and a house of cards to stone f
 matchstick towers, and bowling pins — with realistic rigid-body physics, structural-collapse
 simulation, synthesized sound effects, and a score counter.
 
-**▶️ Play it: https://github.freaxnx01.ch/game-barrel-shooter/**
+**▶️ Play it: https://barrel-blast.freax.games/**
 
 ## Demo
 
@@ -70,8 +70,8 @@ Physics runs on [crashcat](https://github.com/isaac-mason/crashcat), a Jolt-styl
 rigid-body engine built for stable stacking, loaded from
 `https://esm.sh/crashcat@0.0.5`. Structures spawn asleep and stand still until
 hit. The original engine, cannon-es, was compared against it during
-[#9](https://github.com/freaxnx01/game-barrel-shooter/issues/9) and removed in
-[#20](https://github.com/freaxnx01/game-barrel-shooter/issues/20).
+[#9](https://github.com/freaxnx01/game-barrel-blast/issues/9) and removed in
+[#20](https://github.com/freaxnx01/game-barrel-blast/issues/20).
 
 Tests: `node --test test/*.test.mjs` runs the pure-module tests (no
 `package.json`; `node --test test/` does not work on Node 24). The physics

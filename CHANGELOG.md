@@ -6,6 +6,9 @@ All notable changes to this project are documented here, following
 
 ## [Unreleased]
 
+### Changed
+- The game now lives at https://barrel-blast.freax.games/ (repo `game-barrel-blast`), matching its name; the old address barrel-shooter.freax.games forwards there. Settings saved in the browser start fresh, and an installed app has to be installed again
+
 ### Added
 - `2026-12-16 21:01` **Title music**: a playful tune made with Suno plays from your first click and loops; the ⚙ settings have a **Music** on/off switch and a **Volume** slider (both remembered), it gets quieter once you start throwing, and the sound effects are not affected (#174)
 

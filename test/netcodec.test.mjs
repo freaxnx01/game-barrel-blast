@@ -57,7 +57,7 @@ test('isJpegFrame_MagicAndSize', () => {
 });
 test('joinLink_RoundTrip', () => assert.equal(readJoinHash(new URL(joinLinkFor('https://x.y', '/', 'B1H.a b')).hash), 'B1H.a b'));
 test('joinLink_RoomCode_RoundTripAndNormalizes', () => {
-  const back = readJoinHash(new URL(joinLinkFor('https://barrel-shooter.freax.games', '/', 'BBL-1234')).hash);
+  const back = readJoinHash(new URL(joinLinkFor('https://barrel-blast.freax.games', '/', 'BBL-1234')).hash);
   assert.equal(back, 'BBL-1234');
   assert.equal(normalizeRoom(back, 'BBL'), 'BBL-1234');
   assert.equal(normalizeRoom('B1H.abcDEF_12-x', 'BBL'), null);   // a code by hand never reads as a room
