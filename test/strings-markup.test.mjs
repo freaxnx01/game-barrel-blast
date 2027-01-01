@@ -99,7 +99,7 @@ test('strings_PrivacyNotice_NamesUmamiAndGermany', () => {
 });
 test('indexHtml_UmamiSnippet_StaysPageViewsOnly', () => {
   const tag = html.match(/<script defer src="https:\/\/stats\.freaxnx01\.ch\/g\.js"[^>]*><\/script>/)[0];
-  for (const a of ['data-domains="barrel-shooter.freax.games"', 'data-exclude-search="true"', 'data-exclude-hash="true"', 'data-do-not-track="true"']) assert.ok(tag.includes(a), a);
+  for (const a of ['data-domains="barrel-blast.freax.games"', 'data-exclude-search="true"', 'data-exclude-hash="true"', 'data-do-not-track="true"']) assert.ok(tag.includes(a), a);
   assert.ok(!/umami\.track|data-umami-event/.test(html), 'a custom event needs a new notice text');
 });
 test('privacyNotice_EveryExternalScriptHost_Named', () => {

@@ -444,8 +444,8 @@ if (/[?&]fit=1\b/.test(location.search) && /[?&]dev=1\b/.test(location.search)) 
   }
   @media (max-width: 480px) {
     /* the Star button with its count needs the room; the star links to the repo too */
-    #game-nav a[href="https://github.com/freaxnx01/game-barrel-shooter"]:not(.github-button),
-    #game-nav a[href="https://github.com/freaxnx01/game-barrel-shooter"]:not(.github-button) + span { display: none; }
+    #game-nav a[href="https://github.com/freaxnx01/game-barrel-blast"]:not(.github-button),
+    #game-nav a[href="https://github.com/freaxnx01/game-barrel-blast"]:not(.github-button) + span { display: none; }
   }
   @media (max-width: 900px) and (orientation: landscape), (pointer: coarse) and (orientation: landscape) {
     #mob-bar { top: calc(10px + var(--sa-t)); left: calc(150px + var(--sa-l)); right: calc(140px + var(--sa-r)); }
@@ -454,8 +454,8 @@ if (/[?&]fit=1\b/.test(location.search) && /[?&]dev=1\b/.test(location.search)) 
     #power { bottom: calc(56px + var(--sa-b)); }
   }
 </style>
-  <!-- Umami: cookieless pageviews (stats.freaxnx01.ch); only counted on barrel-shooter.freax.games -->
-  <script defer src="https://stats.freaxnx01.ch/g.js" data-website-id="912d311e-bbc0-4346-906e-93876ce3dd26" data-domains="barrel-shooter.freax.games" data-exclude-search="true" data-exclude-hash="true" data-do-not-track="true"></script>
+  <!-- Umami: cookieless pageviews (stats.freaxnx01.ch); only counted on barrel-blast.freax.games -->
+  <script defer src="https://stats.freaxnx01.ch/g.js" data-website-id="912d311e-bbc0-4346-906e-93876ce3dd26" data-domains="barrel-blast.freax.games" data-exclude-search="true" data-exclude-hash="true" data-do-not-track="true"></script>
 </head>
 <body>
 <script src="./version.js"></script>
@@ -5835,7 +5835,7 @@ if (devAudio) window.__bsDuel = { state: () => DUEL, endTurn: (d) => endTurn({ d
 // codes by hand. Everything the relay or the other device sends is untrusted: codes go through decodeCode,
 // messages through parseMessage, and peer text reaches the page only as textContent.
 // ONLINE.role: null | 'H' | 'G'. ONLINE.lobby: the host's lobby (match/lobby.js); a guest keeps the last `lobby` message.
-const RELAY_URL = 'wss://relay.freaxnx01.ch/', RELAY_GAME = 'barrel-shooter', RELAY_PREFIX = 'BBL';
+const RELAY_URL = 'wss://relay.freaxnx01.ch/', RELAY_GAME = 'barrel-shooter', RELAY_PREFIX = 'BBL'; // the relay key keeps the old repo name
 const DEV = new URLSearchParams(location.search).get('dev') === '1';
 const NET_ERR = { size: 'net.err.size', format: 'net.err.format', version: 'net.version', role: 'net.err.role', expired: 'net.err.expired' };
 const HELLO_MS = 1000;   // the guest repeats its hello until the lobby (or a deny) comes back
@@ -7120,11 +7120,11 @@ document.getElementById('ioshintx').addEventListener('click', () => {
   <span style="color:#5a6072" aria-hidden="true">·</span>
   <a href="https://github.freaxnx01.ch/games/" style="color:#8fd8e8;text-decoration:none" data-i18n="nav.more">More Games…</a>
   <span style="color:#5a6072" aria-hidden="true">·</span>
-  <a href="https://github.com/freaxnx01/game-barrel-shooter" target="_blank" rel="noopener" style="color:#8fd8e8;text-decoration:none" data-i18n="nav.source">Source</a>
+  <a href="https://github.com/freaxnx01/game-barrel-blast" target="_blank" rel="noopener" style="color:#8fd8e8;text-decoration:none" data-i18n="nav.source">Source</a>
   <span style="color:#5a6072" aria-hidden="true">·</span>
-  <a href="https://github.com/freaxnx01/game-barrel-shooter/issues/new?title=%5BFeedback%5D%20game-barrel-shooter&labels=feedback" target="_blank" rel="noopener" style="color:#8fd8e8;text-decoration:none" data-i18n="nav.feedback">Feedback</a>
+  <a href="https://github.com/freaxnx01/game-barrel-blast/issues/new?title=%5BFeedback%5D%20game-barrel-blast&labels=feedback" target="_blank" rel="noopener" style="color:#8fd8e8;text-decoration:none" data-i18n="nav.feedback">Feedback</a>
   <span style="color:#5a6072" aria-hidden="true">·</span>
-  <a class="github-button" href="https://github.com/freaxnx01/game-barrel-shooter" data-icon="octicon-star" data-size="small" data-show-count="true" aria-label="Star freaxnx01/game-barrel-shooter on GitHub">Star</a>
+  <a class="github-button" href="https://github.com/freaxnx01/game-barrel-blast" data-icon="octicon-star" data-size="small" data-show-count="true" aria-label="Star freaxnx01/game-barrel-blast on GitHub">Star</a>
 </nav>
 <script async defer crossorigin="anonymous" src="https://buttons.github.io/buttons.js"></script>
 <script>
@@ -7132,7 +7132,7 @@ document.getElementById('ioshintx').addEventListener('click', () => {
     var el = document.getElementById('version-badge');
     if (!el) return;
     var a = document.createElement('a');
-    a.href = 'https://github.com/freaxnx01/game-barrel-shooter/blob/main/CHANGELOG.md';
+    a.href = 'https://github.com/freaxnx01/game-barrel-blast/blob/main/CHANGELOG.md';
     a.target = '_blank';
     a.rel = 'noopener';
     a.title = 'Changelog';
